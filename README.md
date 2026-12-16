@@ -7,7 +7,7 @@ An open reference specification explaining why **Astronomical True Solar Time (ç
 - **Live Reference Calculator**: [BaziLens Free True Solar Time BaZi Calculator](https://www.bazilens.com/input)
 - **Web Whitepaper Edition**: [https://bazilens.github.io/bazi-true-solar-time-guide/](https://bazilens.github.io/bazi-true-solar-time-guide/)
 - **Permanent Archival DOI (CERN Zenodo)**: [10.5281/zenodo.24284920](https://doi.org/10.5281/zenodo.24284920) ([Record](https://zenodo.org/records/24284920))
-- **Synchronized Research Index (69 Studies)**: [https://bazilens.github.io/bazi-true-solar-time-guide/research-index.html](https://bazilens.github.io/bazi-true-solar-time-guide/research-index.html)
+- **Synchronized Research Index (66 Studies)**: [https://bazilens.github.io/bazi-true-solar-time-guide/research-index.html](https://bazilens.github.io/bazi-true-solar-time-guide/research-index.html)
 - **2027 Solar Timing Hub**: [2027 Year of the Fire Goat (Ding Wei) Forecast](https://www.bazilens.com/bazi-2027-forecast)
 - **Complete Foundation Manual**: [The Ultimate Guide to BaZi Reading](https://www.bazilens.com/bazi-reading-ultimate-guide)
 
